@@ -1,3 +1,5 @@
+import List.*
+
 object ex_pattern_matching {
 List(1,2,3) match { case _ => 42}
 
@@ -13,9 +15,9 @@ List(1,2,3) match {case Cons(_, t) => t }
 
 // results in List(2,3)
 
-List(1,2,3) match { case Ni => 42 } 
+List(1,2,3) match { case Nil => 42 }
 
-// results in a MatchError at runtime. A MatchError indicates that noe of the cases in a match expression
+// results in a MatchError at runtime. A MatchError indicates that none of the cases in a match expression
 // match the target.
 
 }

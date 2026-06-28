@@ -1,4 +1,4 @@
-object failingFn2 {
+object failingFn {
   def failingFn(i: Int): Int =
     val y: Int = throw new Exception("fail!")
     try

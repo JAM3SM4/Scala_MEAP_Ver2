@@ -19,7 +19,7 @@ object MyProgram:
     val msg = "The absolute value of %d is %d"
     msg.format(x, abs(x))
 
-  // Main entry point of the program. It takes no arguements amd its return type is Unit.
+  // Main entry point of the program. It takes no arguments and its return type is Unit.
   @main def printAbs: Unit =
     println(formatAbs(-42))
 
